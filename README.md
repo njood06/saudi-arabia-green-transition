@@ -36,6 +36,16 @@ The final dataset contains 5,213 records covering 210 countries from 2000 to 202
 - Scatter Plot
 - Dynamic Start Year Parameter
 
+## Dashboard Previews
+
+### Saudi Arabia's Solar Energy Progress
+
+![Saudi Arabia's Solar Energy Progress](solar-energy-dashboard.png)
+
+### Carbon Emissions & Environmental Impact
+
+![Carbon Emissions & Environmental Impact](environmental-impact-dashboard.png)
+
 ## Key Findings
 - Solar electricity generation increased from 0.21 TWh in 2019 to 8.23 TWh in 2024, representing approximately 39-fold growth.
 - Saudi Arabia ranked 28th out of 191 countries in solar electricity generation in 2024.
